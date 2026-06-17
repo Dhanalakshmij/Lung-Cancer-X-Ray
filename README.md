@@ -1,4 +1,4 @@
-# 🫁 Lung Cancer X-Ray Analysis System
+# Lung Cancer X-Ray Analysis System
 
 > **AI-Powered IoT Medical Imaging Analysis**
 
@@ -39,7 +39,7 @@ This is a comprehensive React-based dashboard that simulates the end-to-end proc
 
 1.  **Clone the repository**:
     ```bash
-    git clone https://github.com/aryanrajrcotba/Lung-Cancer-X-Ray-Analysis-System.git
+    git clone https://github.com/Dhanalakshmij/Lung-Cancer-X-Ray.git
     ```
 2.  **Navigate to the folder**:
     ```bash
